@@ -9,8 +9,10 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
+    "@mapbox/togeojson": "^0.16.2",
     "chanfana": "^3.3.0",
     "hono": "^4.12.12",
+    "xmldom": "^0.6.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
